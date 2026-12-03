@@ -22,11 +22,11 @@ data class UpdateInfo(
     val sha256: String? = null,
 )
 
-const val ROOT_MY_GALAXY_URL = "https://github.com/HyperRamzey/Root-My-Galaxy"
+const val ROOT_MY_GALAXY_URL = "https://github.com/yhx5768/Root-My-Galaxy"
 
 object AppUpdater {
 
-    private const val GITHUB_API = "https://api.github.com/repos/HyperRamzey/Root-My-Galaxy"
+    private const val GITHUB_API = "https://api.github.com/repos/yhx5768/Root-My-Galaxy"
     private const val RELEASES_PAGE = "$ROOT_MY_GALAXY_URL/releases/latest"
 
     suspend fun fetchLatestRelease(): UpdateInfo? = withContext(Dispatchers.IO) {

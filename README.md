@@ -10,10 +10,14 @@ after every reboot, using the phone's own wireless ADB daemon (no PC).
 
 The application is kept separate from device offsets, native exploit
 payloads, and KernelSU build artifacts: those live in
-[Root-My-Galaxy-Payloads](https://github.com/HyperRamzey/Root-My-Galaxy-Payloads),
+[Root-My-Galaxy-Payloads](https://github.com/yhx5768/Root-My-Galaxy-Payloads),
 which also serves the live feed this app consumes.
 
-[Latest release](https://github.com/HyperRamzey/Root-My-Galaxy/releases)
+[Latest release](https://github.com/yhx5768/Root-My-Galaxy/releases)
+
+This fork's feed adds the China Fold5 **`SM-F9460` / `F9460ZCS9GZI1`**
+profile on kernel 5.15.189 (device-tested). The existing `SM-F946B` Fold5
+profiles remain available through the same feed.
 
 
 Use only on devices you own or are explicitly authorized to test.

@@ -273,9 +273,9 @@ class PayloadRepository(private val context: Context) {
         }
 
         private const val COMMIT_API_URL =
-            "https://api.github.com/repos/HyperRamzey/Root-My-Galaxy-Payloads/git/ref/heads/main"
+            "https://api.github.com/repos/yhx5768/Root-My-Galaxy-Payloads/git/ref/heads/main"
         private const val RAW_REPOSITORY =
-            "https://raw.githubusercontent.com/HyperRamzey/Root-My-Galaxy-Payloads"
+            "https://raw.githubusercontent.com/yhx5768/Root-My-Galaxy-Payloads"
         private const val MUTABLE_RAW_PREFIX = "$RAW_REPOSITORY/main/"
         private const val MANIFEST_PATH = "support/targets-v3.json"
         private const val MANIFEST_CACHE = "payloads/targets-cache.json"
